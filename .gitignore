@@ -1,0 +1,16 @@
+ml-zoomcamp-2026.code-workspace
+data/
+data.zip
+__pycache__
+practice.ipynb
+
+serverless-env/
+
+# Model files
+*.onnx
+*.onnx.data
+
+# Environment variables and secrets
+.env
+.env.*
+
